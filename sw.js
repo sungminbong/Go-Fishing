@@ -1,5 +1,5 @@
-// 한마리만 더 큰 놈으로.... 통합 v1 오프라인 캐시
-var CACHE = 'fishing-pick-log-v1';
+// 한마리만 더 큰 놈으로.... 통합 v1.1 오프라인 캐시
+var CACHE = 'fishing-pick-log-v1-1';
 var ASSETS = [
   './',
   './index.html',
