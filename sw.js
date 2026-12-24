@@ -1,12 +1,13 @@
-// 한마리만 더 큰 놈으로.... 통합 v1.1 오프라인 캐시
-var CACHE = 'fishing-pick-log-v1-1';
+// 한마리만 더 큰 놈으로.... 통합 v1.2 오프라인 캐시
+var CACHE = 'fishing-pick-log-v1-2';
 var ASSETS = [
   './',
   './index.html',
   './manifest.webmanifest',
   './icon.png',
   './icon-192.png',
-  './icon-512.png'
+  './icon-512.png',
+  './icon-maskable-512.png'
 ];
 
 self.addEventListener('install', function (event) {

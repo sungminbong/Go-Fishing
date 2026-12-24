@@ -10,10 +10,10 @@
 
 | 파일 | 역할 |
 | --- | --- |
-| `index.html` | 앱 본체 (통합 v1.1) |
+| `index.html` | 앱 본체 (통합 v1.2) |
 | `manifest.webmanifest` | 홈 화면 설치 정보 |
 | `sw.js` | 오프라인 캐시 (통신이 끊겨도 저장된 앱으로 열림) |
-| `icon.png`, `icon-192.png`, `icon-512.png` | 앱 아이콘 |
+| `icon.png`, `icon-192.png`, `icon-512.png`, `icon-maskable-512.png` | 앱 아이콘 |
 
 ## 메모
 

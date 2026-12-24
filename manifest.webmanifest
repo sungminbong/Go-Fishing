@@ -3,9 +3,14 @@
   "short_name": "출조일 Pick",
   "description": "출조일 Pick 추천일과 낚시일지 예약·조과 기록을 하나로 합친 앱",
   "lang": "ko",
+  "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
   "orientation": "portrait",
   "background_color": "#0b2447",
   "theme_color": "#0b2447",
@@ -27,6 +32,12 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
